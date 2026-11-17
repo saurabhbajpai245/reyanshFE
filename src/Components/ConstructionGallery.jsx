@@ -15,7 +15,7 @@ const beforeMedia = [
   {
     type: 'image',
     src: '/before/image-3.jpeg',
-    title: 'Before Construction Image',
+    title: 'In-Progress Construction Image',
   },
   {
     type: 'image',
@@ -67,28 +67,18 @@ const beforeMedia = [
 const afterMedia = [
   {
     type: 'image',
-    src: '/after/image-1.jpeg',
-    title: 'Completed Interior',
+    src: '/after/image-7.jpeg',
+    title: '',
   },
   {
-    type: 'video',
-    src: '/after/video-3.mp4',
-    title: 'Completed Project Video',
+    type: 'image',
+    src: '/after/image-1.jpeg',
+    title: 'Completed Interior',
   },
   {
     type: 'image',
     src: '/after/image-2.jpeg',
     title: 'Finished Construction',
-  },
-  {
-    type: 'video',
-    src: '/after/video-1.mp4',
-    title: 'Completed Project Video',
-  },
-  {
-    type: 'video',
-    src: '/after/video-2.mp4',
-    title: 'Completed Project Video',
   },
   {
     type: 'image',
@@ -97,8 +87,23 @@ const afterMedia = [
   },
   {
     type: 'image',
+    src: '/after/image-8.jpeg',
+    title: '',
+  },
+  {
+    type: 'video',
+    src: '/after/video-2.mp4',
+    title: 'Completed Project Video',
+  },
+  {
+    type: 'image',
     src: '/after/image-4.jpeg',
     title: '',
+  },
+  {
+    type: 'video',
+    src: '/after/video-1.mp4',
+    title: 'Completed Project Video',
   },
   {
     type: 'image',
@@ -111,14 +116,9 @@ const afterMedia = [
     title: '',
   },
   {
-    type: 'image',
-    src: '/after/image-7.jpeg',
-    title: '',
-  },
-  {
-    type: 'image',
-    src: '/after/image-8.jpeg',
-    title: '',
+    type: 'video',
+    src: '/after/video-3.mp4',
+    title: 'Completed Project Video',
   },
   {
     type: 'image',
@@ -322,7 +322,7 @@ export default function ConstructionGallery() {
 
         {/* Before slider */}
         <GallerySlider
-          title="Before Construction"
+          title="In-Progress Projects"
           subtitle="The Beginning"
           items={beforeMedia}
           onMediaClick={setSelectedMedia}
@@ -330,7 +330,7 @@ export default function ConstructionGallery() {
 
         {/* After slider */}
         <GallerySlider
-          title="After Construction"
+          title="Completed Projects"
           subtitle="The Transformation"
           items={afterMedia}
           onMediaClick={setSelectedMedia}

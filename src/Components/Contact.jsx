@@ -30,7 +30,7 @@ Project Details: ${form.message}`
     )
 
     window.location.href =
-      `mailto:info@riyanshconstruction.in?subject=${encodeURIComponent('Construction Consultancy Enquiry')}&body=${emailBody}`
+      `mailto:info@reyanshconstruction.com?subject=${encodeURIComponent('Construction Consultancy Enquiry')}&body=${emailBody}`
   }
 
   return (
@@ -75,6 +75,7 @@ Project Details: ${form.message}`
                   {phoneNumbers.map((phone) => (
                     <a
                       key={phone}
+                      style={{textDecoration: 'underline'}}
                       href={`tel:${phone}`}
                       className="block text-lg font-medium transition hover:text-gold-light"
                     >
