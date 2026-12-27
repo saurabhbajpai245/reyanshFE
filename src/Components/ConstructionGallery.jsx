@@ -72,6 +72,21 @@ const afterMedia = [
   },
   {
     type: 'image',
+    src: '/after/image-11.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-12.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-13.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
     src: '/after/image-1.jpeg',
     title: 'Completed Interior',
   },
@@ -128,6 +143,41 @@ const afterMedia = [
   {
     type: 'image',
     src: '/after/image-10.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-14.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-15.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-16.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-17.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-18.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-19.jpeg',
+    title: '',
+  },
+  {
+    type: 'image',
+    src: '/after/image-20.jpeg',
     title: '',
   }
 ] 
